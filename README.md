@@ -35,6 +35,8 @@ I used Power Query to import the shipment and document CSVs and preserve missing
 - [Power BI style guide](docs/Export_Operations_Analytics_Style_Guide.docx) records layout, typography, and visual settings.
 - [Portfolio case study](docs/PORTFOLIO_CASE_STUDY.md) contains the project write-up.
 
-## Add the approved report assets
+## Open the Power BI report
 
-Place the approved report in `powerbi/Export Operations Analytics.pbix`. Put the two final page captures in `screenshots/shipment-reliability.png` and `screenshots/documentation-exceptions.png`. Capture each with the Lane slicer cleared and visual selections dismissed. Before publishing, test the packaged PBIX on a fresh path and update its CSV source paths to the bundled `data/` files if refresh still points to the original location.
+1. Open the [Power BI report folder](powerbi/) and download `Export Operations Analytics.pbix`.
+2. Open the file in Power BI Desktop. Use the Lane slicer and the page buttons to explore both report pages.
+3. If you want to refresh the report, download the CSVs from the [data folder](data/) and update the source paths in Power BI Desktop to point to your local copies.
