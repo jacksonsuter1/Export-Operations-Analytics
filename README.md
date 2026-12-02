@@ -11,11 +11,11 @@ A two-page Power BI report that helps an export coordinator compare departure re
 
 ### Shipment Reliability
 
-![Shipment Reliability report with departure KPIs, lane comparison, and monthly trend](screenshotsshipment-reliability.png)
+![Shipment Reliability report with departure KPIs, lane comparison, and monthly trend](screenshots/screenshotsshipment-reliability.png)
 
 ### Documentation Exceptions
 
-![Documentation Exceptions report with late acceptance counts and the open overdue queue](screenshotsdocumentation-exceptions.png)
+![Documentation Exceptions report with late acceptance counts and the open overdue queue](screenshots/screenshotsdocumentation-exceptions.png)
 
 ## Findings from the simulated data
 
